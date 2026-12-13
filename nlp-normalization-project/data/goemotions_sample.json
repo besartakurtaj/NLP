@@ -1,0 +1,3302 @@
+[
+  {
+    "id": "eczi9m5",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Yeah, this is always my first thought when I read this kind of stuff, kinda sad to be honest",
+    "clean": "Yeah, this is always my first thought when I read this kind of stuff, kind of sad to be honest",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eczs8ld",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "How can you look at that. it hurts.",
+    "clean": "How can you look at that. it hurts.",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "ed0t7qj",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Nope. I like looking at people.",
+    "clean": "No. I like looking at people.",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "ed3m8lj",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thanks, that's what I was looking for!",
+    "clean": "Thanks, that's what I was looking for!",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "ed4y9y8",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "its ok, glad i watched the show, i enjoyed it.",
+    "clean": "it's okay, glad i watched the show, i enjoyed it.",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "ed6l07f",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "That sounds simple and good",
+    "clean": "That sounds simple and good",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "ed89jyx",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "That was painful.",
+    "clean": "That was painful.",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "edbrmlc",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "I see. Thanks again.",
+    "clean": "I see. Thanks again.",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "edbzy92",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Sad but true",
+    "clean": "Sad but true",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "edfagcs",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "No, not at all.",
+    "clean": "No, not at all.",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "edijml4",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "oh. i didnt know that. ty",
+    "clean": "oh. i didn't know that. thank you",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "edmm982",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "No. This simply is not the case",
+    "clean": "No. This simply is not the case",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "edou9ti",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Sad and very true though. Case in point.",
+    "clean": "Sad and very true though. Case in point.",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "edpyjip",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "this is cute",
+    "clean": "this is cute",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "edy29o3",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "This is hilarious",
+    "clean": "This is hilarious",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "ee42s7t",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "I literally do not like this",
+    "clean": "I literally do not like this",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "ee6esd1",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "thank you guys!",
+    "clean": "thank you guys!",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "ee8mbg9",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "too bad nothing came off it",
+    "clean": "too bad nothing came off it",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eeb1roy",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Nah no one can help me",
+    "clean": "No no one can help me",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eebmj26",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "He's been amazing tonight",
+    "clean": "He's been amazing tonight",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eeiq2eg",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thanks! I didn't understand til now",
+    "clean": "Thanks! I didn't understand until now",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eejx7sa",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "its pretty wholesome tho",
+    "clean": "It's pretty wholesome though",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eemjxtq",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Wow thanks I gotta try this!",
+    "clean": "Wow thanks I got to try this!",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eeoss22",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "It's not like it's a bad thing...",
+    "clean": "It's not like it's a bad thing...",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eev4zgt",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Happy cake day friend",
+    "clean": "Happy cake day friend",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eevrhgp",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "This is just so beautiful, man!",
+    "clean": "This is just so beautiful, man!",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eewfeon",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "a lost art",
+    "clean": "a lost art",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eewk0mr",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "I miss him...",
+    "clean": "I miss him...",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eeybdzp",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "it's kinda cute",
+    "clean": "it's kind of cute",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eez0h9b",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "U guys are super cute together.",
+    "clean": "You guys are super cute together.",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eezbune",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "That does help a bit, thanks.",
+    "clean": "That does help a bit, thanks.",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eezz9z2",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Haha well thank you so much! You've been the only person to say that",
+    "clean": "Haha well thank you so much! You've been the only person to say that",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "ef3esfk",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "this is such a happy video",
+    "clean": "this is such a happy video",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "ef3fbc2",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "Not look much beautiful.",
+    "clean": "Not look much beautiful.",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "ef71i8d",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "For her? Nah",
+    "clean": "For her? No",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "ef7v25i",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "you are correct, but now it is over. and i cry",
+    "clean": "you are correct, but now it is over. and i cry",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "efbjkic",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "This is not good.",
+    "clean": "This is not good.",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "efgit9z",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "It's so sad",
+    "clean": "It's so sad",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "efh0jsn",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "congrats. i'm broken rn but if I wasn't I'd be happy for you",
+    "clean": "congratulations. i'm broken right now but if I wasn't I'd be happy for you",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "efh5jz9",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Not my sub not my problem",
+    "clean": "Not my subreddit not my problem",
+    "source_split": "train",
+    "split": "forum_dev",
+    "original_pilot": false
+  },
+  {
+    "id": "eczmpez",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "This makes me happy. Happy new year everyone",
+    "clean": "This makes me happy. Happy new year everyone",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eczw5ul",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "It happened and I'm very happy",
+    "clean": "It happened and I'm very happy",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eczwg8f",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Omg this is so amazing ! Keep up the awesome work and have a fantastic New Year !",
+    "clean": "Oh my goodness this is so amazing ! Keep up the awesome work and have a fantastic New Year !",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed02ib9",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Not pretty right now",
+    "clean": "Not pretty right now",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed0ybo6",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "That was the first thing we tried and we could not get it to work.",
+    "clean": "That was the first thing we tried and we could not get it to work.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed1lzlh",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thx! Happy New Year!",
+    "clean": "Thanks! Happy New Year!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed2ijjh",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "im glad that's not what the game is about then",
+    "clean": "I'm glad that's not what the game is about then",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed2shn2",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "No! but they seem awesome!",
+    "clean": "No! but they seem awesome!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed3ahde",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Please stop LOOKING, and go.",
+    "clean": "Please stop LOOKING, and go.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed3uwkx",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "i don't love love love it",
+    "clean": "i don't love love love it",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed45gu1",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "That would be awesome",
+    "clean": "That would be awesome",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed4cils",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "No, go home",
+    "clean": "No, go home",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed4i059",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "Oh we're doing this again huh",
+    "clean": "Oh we're doing this again huh",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed5ggob",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "That is not how that all went down. Good story though.",
+    "clean": "That is not how that all went down. Good story though.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed5gvdq",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "this video makes me sad",
+    "clean": "this video makes me sad",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed5i5bn",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Ok I see what you mean. Thanks.",
+    "clean": "okay I see what you mean. Thanks.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed5vcsi",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "Well the three games is all we have to go off of, and he was bad.",
+    "clean": "Well the three games is all we have to go off of, and he was bad.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed6kfll",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "You two are perfect for one another.",
+    "clean": "You two are perfect for one another.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed6lzu6",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "Too bad they lost.",
+    "clean": "Too bad they lost.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed6qok4",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "this actually made me LOL, thanks",
+    "clean": "this actually made me Laughing out loud, thanks",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed7oedr",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "This is kinda cute",
+    "clean": "This is kind of cute",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed8688n",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thanks, came here for this",
+    "clean": "Thanks, came here for this",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed8kqr6",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "that's not what he's saying at that part",
+    "clean": "that's not what he's saying at that part",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed8m8b5",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "True Story! That's the sad Part of it...",
+    "clean": "True Story! That's the sad Part of it...",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed8tiz9",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Guess it's a good thing he cant feel them anymore",
+    "clean": "Guess it's a good thing he can't feel them anymore",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed8z336",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Really seemed like a great guy :(",
+    "clean": "Really seemed like a great guy :(",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed97kbk",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "that doesn't make any sense at all.",
+    "clean": "that doesn't make any sense at all.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edar4fs",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "That's kind of sad to be honest.",
+    "clean": "That's kind of sad to be honest.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edd01hp",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "This was beautiful!",
+    "clean": "This was beautiful!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ede2g6l",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Nah, I'm good. But thanks.",
+    "clean": "No, I'm good. But thanks.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edeeiia",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Nope, not really",
+    "clean": "No, not really",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edeidcw",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "They live was a great film.",
+    "clean": "They live was a great film.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edevom9",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "We are! Thank you!",
+    "clean": "We are! Thank you!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edfyfla",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Congrats to you",
+    "clean": "Congratulations to you",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edgcyz2",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Sadly I don't think even half the people who watched the game are gonna hear about that.",
+    "clean": "Sadly I don't think even half the people who watched the game are going to hear about that.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edi63lu",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "Yes I was feeling bad that hes friends left him",
+    "clean": "Yes I was feeling bad that his friends left him",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edicaam",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "I don't live there just have family there.",
+    "clean": "I don't live there just have family there.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edj55bq",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Yup, thanks, I've got someone coming this week - good idea",
+    "clean": "Yes, thanks, I've got someone coming this week - good idea",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edjadyt",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Also thank you for the advice.",
+    "clean": "Also thank you for the advice.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edjiebi",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Lol. Well, I enjoyed our heart to heart either way",
+    "clean": "Laughing out loud. Well, I enjoyed our heart to heart either way",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edjinp3",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "That was a great episode",
+    "clean": "That was a great episode",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edjvqje",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "I'm so happy for you !",
+    "clean": "I'm so happy for you !",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edkgalt",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Yes, but you don't need it to play.",
+    "clean": "Yes, but you don't need it to play.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edkkusw",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Yay! Nice work everyone. I love reddit.",
+    "clean": "Yay! Nice work everyone. I love reddit.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edla0ql",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "I'll try. Thank you.",
+    "clean": "I'll try. Thank you.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edlc6eh",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "thank you so much. i needed this.",
+    "clean": "thank you so much. i needed this.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edle1ah",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "this is painful",
+    "clean": "this is painful",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edm92vo",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Cant you tell how sad she is from her face?",
+    "clean": "Can't you tell how sad she is from her face?",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edncb7t",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "Yeah it's a weird thing people do",
+    "clean": "Yeah it's a weird thing people do",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ednoilw",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Omg this is great.",
+    "clean": "Oh my goodness this is great.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ednz0he",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Does not look bad! Thnx!",
+    "clean": "Does not look bad! Thanks!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edo2jop",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "This isn't really wholesome",
+    "clean": "This isn't really wholesome",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edo9oyo",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "It definitely doesn't work if you give up.",
+    "clean": "It definitely doesn't work if you give up.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edohplt",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "No, just dont show off your books.",
+    "clean": "No, just don't show off your books.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edolura",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "I'm disappointed in you too.",
+    "clean": "I'm disappointed in you too.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edotom8",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "What a beautiful response!",
+    "clean": "What a beautiful response!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edqdins",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "i dont think you guys understand it at all tbh.",
+    "clean": "i don't think you guys understand it at all to be honest.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edst37m",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Happy just came out",
+    "clean": "Happy just came out",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edtntgz",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "Well thats just mean.",
+    "clean": "Well that's just mean.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edufbf2",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "Whenever I have felt it would work. I wasn't always right but it never hurt to ask.",
+    "clean": "Whenever I have felt it would work. I wasn't always right but it never hurt to ask.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edugt9g",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "What a great word",
+    "clean": "What a great word",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eduml8h",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "Missed that part, but now I see where you are coming from.",
+    "clean": "Missed that part, but now I see where you are coming from.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edv0snc",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "I hate when that happens.",
+    "clean": "I hate when that happens.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edv72m6",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Why am I crying rn...",
+    "clean": "Why am I crying right now...",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edvk9q8",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Cute but I dont like where this is going",
+    "clean": "Cute but I don't like where this is going",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edwr3cq",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "In my few years playing I never knew this ... I feel so lost now",
+    "clean": "In my few years playing I never knew this ... I feel so lost now",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edx6mdm",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "That looks pretty cool",
+    "clean": "That looks pretty cool",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edxuwmc",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Not against us this season, apparently.",
+    "clean": "Not against us this season, apparently.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edxzwhq",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Im glad to hear it !!!",
+    "clean": "I'm glad to hear it !!!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edybs4x",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "This is simple but great.",
+    "clean": "This is simple but great.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edytin2",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "Didn't u just say ur new to this? Why are you speaking?",
+    "clean": "Didn't you just say you're new to this? Why are you speaking?",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "edz80ej",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Oh well... I'll like both of you.",
+    "clean": "Oh well... I'll like both of you.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ee0e1o9",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "That's got nothing to do with anything that's happened in this thread",
+    "clean": "That's got nothing to do with anything that's happened in this thread",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ee0luuz",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Omg! That's awesome thank you so much!",
+    "clean": "Oh my goodness! That's awesome thank you so much!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ee0v0ma",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Okay that was funny lol",
+    "clean": "Okay that was funny laughing out loud",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ee2qnkr",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "no one loves me",
+    "clean": "no one loves me",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ee32os5",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Oh no, not again!",
+    "clean": "Oh no, not again!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ee33bax",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "I am so sorry that happened to you.",
+    "clean": "I am so sorry that happened to you.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ee35wh5",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Excellent as always",
+    "clean": "Excellent as always",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ee4pwot",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "This is irrelevant to what we were talking about.",
+    "clean": "This is irrelevant to what we were talking about.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ee4v6r0",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "That has literally never happened.",
+    "clean": "That has literally never happened.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ee4ypiw",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Great show honestly",
+    "clean": "Great show honestly",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ee7i2m2",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "nah he only had one good year really",
+    "clean": "no he only had one good year really",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ee7y4ul",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "OMG thank you. Just thank you all",
+    "clean": "Oh my goodness thank you. Just thank you all",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ee92g5p",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thanks! Clearly I am new to reddit. Thx!",
+    "clean": "Thanks! Clearly I am new to reddit. Thanks!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ee94idc",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Great job, now let's get two points.",
+    "clean": "Great job, now let's get two points.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eebgpli",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "You're a great dad.",
+    "clean": "You're a great dad.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eebzgi2",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "My family never cared enough, I wish they did...",
+    "clean": "My family never cared enough, I wish they did...",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eec7zl6",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Nah, you did all right.",
+    "clean": "No, you did all right.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eecexwh",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Sadly, it was not",
+    "clean": "Sadly, it was not",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eed90ay",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thanks! You too!",
+    "clean": "Thanks! You too!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eeeakrb",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Thats pretty sweet.",
+    "clean": "That's pretty sweet.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eefdghv",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Me too! And he was so happy to get that out of her back, he seems like he really cares.",
+    "clean": "Me too! And he was so happy to get that out of her back, he seems like he really cares.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eefkj15",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "That seems like an issue with you not him",
+    "clean": "That seems like an issue with you not him",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eegdkvv",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Can't say that I do, no.",
+    "clean": "Can't say that I do, no.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eegqw2j",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "This is completely false.",
+    "clean": "This is completely false.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eegylx5",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "I MEAN HE'S NOT WRONG",
+    "clean": "I MEAN HE'S NOT WRONG",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eehb4an",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Sorry. Was hard to understand for me as well.",
+    "clean": "Sorry. Was hard to understand for me as well.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eeijhkm",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Kid looks like he's about to cry",
+    "clean": "Kid looks like he's about to cry",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eeju6ax",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thanks! I'll work on this next time!",
+    "clean": "Thanks! I'll work on this next time!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eeklwuz",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "You don't get it man",
+    "clean": "You don't get it man",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eel7ngf",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "That didn't go the way I thought it would",
+    "clean": "That didn't go the way I thought it would",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eeli19e",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Your dad is awesome",
+    "clean": "Your dad is awesome",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eemg9of",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "The new movie doesnt even look very good honestly",
+    "clean": "The new movie doesn't even look very good honestly",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "een6c9m",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "I feel your pain...",
+    "clean": "I feel your pain...",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eeoeeat",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thank you very much for the advice I didn't really have anywhere else to turn",
+    "clean": "Thank you very much for the advice I didn't really have anywhere else to turn",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eep0gog",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "I'm not crying, you're crying",
+    "clean": "I'm not crying, you're crying",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eeq7x6n",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "Hate people like this",
+    "clean": "Hate people like this",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eeq9w4n",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Yep. Seriously painful to read",
+    "clean": "Yes. Seriously painful to read",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eeqe6t1",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Lol! Great question",
+    "clean": "Laughing out loud! Great question",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eer8acz",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "That sounds so terrible. I'm very sorry.",
+    "clean": "That sounds so terrible. I'm very sorry.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eerpbco",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "It is bad tho.",
+    "clean": "It is bad though.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eerpftu",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "I really like this play on words.",
+    "clean": "I really like this play on words.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eersreo",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Nah let's not be those people.",
+    "clean": "No let's not be those people.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ees5ex7",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "I dont believe you",
+    "clean": "I don't believe you",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eesdp9m",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "I actually enjoy watching this while eating",
+    "clean": "I actually enjoy watching this while eating",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eesfj33",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Nah, I like that they come here and tell on themselves.",
+    "clean": "No, I like that they come here and tell on themselves.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eesjojx",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Even if I did, no one would believe me....,",
+    "clean": "Even if I did, no one would believe me....,",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eet8we2",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Okay, thank you!",
+    "clean": "Okay, thank you!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eeu6tbf",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "This is awesome!",
+    "clean": "This is awesome!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eeu99e7",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thanks for the response!",
+    "clean": "Thanks for the response!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eev0j29",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "That's just sad if it's for a game",
+    "clean": "That's just sad if it's for a game",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eev4n9v",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Nope. Has been and still is my favorite",
+    "clean": "No. Has been and still is my favorite",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eevgqg2",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "No I dont think I said that anywhere",
+    "clean": "No I don't think I said that anywhere",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eevgs0l",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "thats adorable aw",
+    "clean": "that's adorable aw",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eevhwlj",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "It didnt last long sadly",
+    "clean": "It didn't last long sadly",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eevkhqx",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "no it's not",
+    "clean": "no it's not",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eevyn9h",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Can't even do that anymore :(",
+    "clean": "Can't even do that anymore :(",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eexilrg",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thanks. We'll do our best :)",
+    "clean": "Thanks. We'll do our best :)",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eexo4w2",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Imagine thinking like this. I feel kinda bad for them.",
+    "clean": "Imagine thinking like this. I feel kind of bad for them.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eez6x6n",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "This is just sad. So, so sad.",
+    "clean": "This is just sad. So, so sad.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "eezezkf",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "thanks. I really hope it does get better",
+    "clean": "thanks. I really hope it does get better",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef0h8s6",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "We don't do that here",
+    "clean": "We don't do that here",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef2zdbo",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "This is actually kinda cool, I like it!!",
+    "clean": "This is actually kind of cool, I like it!!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef4e3zp",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Oh wow, I feel bad for the parents, they had no idea",
+    "clean": "Oh wow, I feel bad for the parents, they had no idea",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef5fnn9",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Glad they made it..",
+    "clean": "Glad they made it..",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef5zqj3",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Nah I wish, that would have been awesome!!",
+    "clean": "No I wish, that would have been awesome!!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef635h2",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Nope. Not how things are done around here.",
+    "clean": "No. Not how things are done around here.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef672mt",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "I have to watch it. Sounds pretty cool hahaha",
+    "clean": "I have to watch it. Sounds pretty cool hahaha",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef73u74",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Omg wow, this is great. Thank you so much!",
+    "clean": "Oh my goodness wow, this is great. Thank you so much!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef7mc0e",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "That feels nice.",
+    "clean": "That feels nice.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef80ro5",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "The second half of the game was a big disappointment for me. I really wish they kept the family around for much longer.",
+    "clean": "The second half of the game was a big disappointment for me. I really wish they kept the family around for much longer.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef8350g",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "I saw this to, thanks tho :) it helps but not as much as I'd like",
+    "clean": "I saw this too, thanks though :) it helps but not as much as I'd like",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef8bz8m",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "felt that so hard too",
+    "clean": "felt that so hard too",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef8ilhi",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Everyone is sad on this sub dont take it personally if you don't get any replies.",
+    "clean": "Everyone is sad on this subreddit don't take it personally if you don't get any replies.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef8jnka",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "That face too. Everything was perfect.",
+    "clean": "That face too. Everything was perfect.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef8rs9h",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "so painful to watch",
+    "clean": "so painful to watch",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ef8tuap",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "And perfectly perfect.",
+    "clean": "And perfectly perfect.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "efa8no8",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "oh thats a good one ;)",
+    "clean": "oh that's a good one ;)",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "efahrc0",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Couldn't agree more",
+    "clean": "Couldn't agree more",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "efamnsp",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "i also cried",
+    "clean": "i also cried",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "efbfj3a",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Not at all!",
+    "clean": "Not at all!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "efc2x20",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Made my day",
+    "clean": "Made my day",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "efdaasf",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Your name is amazing",
+    "clean": "Your name is amazing",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "efden8o",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "This made me sad",
+    "clean": "This made me sad",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "efemdc8",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "It was totally worth it.",
+    "clean": "It was totally worth it.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "effcqjx",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "That is incredibly disheartening.",
+    "clean": "That is incredibly disheartening.",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "efg9cqg",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Glad to hear it :) definitely more on the way!",
+    "clean": "Glad to hear it :) definitely more on the way!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "efgbfwf",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Yep.... Have fun",
+    "clean": "Yes.... Have fun",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "efgoig0",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "thats one impressive car!!",
+    "clean": "that's one impressive car!!",
+    "source_split": "train",
+    "split": "forum_train",
+    "original_pilot": false
+  },
+  {
+    "id": "ed1amhd",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "If it's true i'm sad he's leaving but I wish him nothing but the best.",
+    "clean": "If it's true i'm sad he's leaving but I wish him nothing but the best.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed1jqzi",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thank you thank you!",
+    "clean": "Thank you thank you!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed1k0vz",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "Nope. Don't need rewards at all.",
+    "clean": "No. Don't need rewards at all.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed1pn0a",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "I guess some people just hate fun, lol",
+    "clean": "I guess some people just hate fun, laughing out loud",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed1tqle",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "oh, my bad",
+    "clean": "oh, my bad",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed21elv",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "This whole sub makes me sad.",
+    "clean": "This whole subreddit makes me sad.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed2h0l8",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Happy cake day!",
+    "clean": "Happy cake day!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed391go",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "yea I was gonna say that looks pretty good to me",
+    "clean": "yeah I was going to say that looks pretty good to me",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "ed3klo0",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Couldn't have happened to a nicer person.",
+    "clean": "Couldn't have happened to a nicer person.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed407nf",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "You're welcome, I think.",
+    "clean": "You're welcome, I think.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed48aqg",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "Just keep going and don't lose hope. Stuff like this can happen all the time to anybody. It's just bad luck",
+    "clean": "Just keep going and don't lose hope. Stuff like this can happen all the time to anybody. It's just bad luck",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed5f85d",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "It's wonderful because it's awful. At not with.",
+    "clean": "It's wonderful because it's awful. At not with.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed65k7z",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "I've been watching it recently and it is such an amazing show!",
+    "clean": "I've been watching it recently and it is such an amazing show!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed6kkav",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Nah, he's much smarter than I am about soccer.",
+    "clean": "No, he's much smarter than I am about soccer.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed6rggk",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Wow. Thanks for this.",
+    "clean": "Wow. Thanks for this.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "ed79rh8",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "You didn't watch it to the end.",
+    "clean": "You didn't watch it to the end.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed7bg7i",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "It's honestly the best news I've heard all season.",
+    "clean": "It's honestly the best news I've heard all season.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed7v95i",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Ahhh, I see it now. Thanks.",
+    "clean": "Ah, I see it now. Thanks.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed84nf6",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "This would be very much appreciated.",
+    "clean": "This would be very much appreciated.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ed9h1fn",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "Our soil needs the help! That would be a really unpleasant job.",
+    "clean": "Our soil needs the help! That would be a really unpleasant job.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edafb8b",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "It depends on who you ask. i didnt downvote you, im answering now",
+    "clean": "It depends on who you ask. I didn't downvote you, I'm answering now",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edcqf5m",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "that was so sad :(",
+    "clean": "that was so sad :(",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eddtdfn",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "It still wouldn't make sense. The problem isn't the looks",
+    "clean": "It still wouldn't make sense. The problem isn't the looks",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ede19cv",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "That's what I came here for, thanks",
+    "clean": "That's what I came here for, thanks",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edem6q7",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "literally I feel like crying",
+    "clean": "literally I feel like crying",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edeoxjd",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thanks for your response",
+    "clean": "Thanks for your response",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edeyffz",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thank you, that is interesting!",
+    "clean": "Thank you, that is interesting!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edf6q95",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "I really havent found any of these so far that funny. Although his backflips and other stuff are pretty impressive",
+    "clean": "I really haven't found any of these so far that funny. Although his backflips and other stuff are pretty impressive",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edfjbsv",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Don't stress it. Good Luck!",
+    "clean": "Don't stress it. Good Luck!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edfs5k1",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Oh man that hurt to watch",
+    "clean": "Oh man that hurt to watch",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edftlbc",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "... that's simply wrong.",
+    "clean": "... that's simply wrong.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "edhfomd",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "It's good though because itll make you cherish the happy times while youre in them, instead of lookinf back on them.",
+    "clean": "It's good though because it'll make you cherish the happy times while you're in them, instead of looking back on them.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edhoqsl",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "wow. thank you. you dont know how badly i needed that tbh",
+    "clean": "wow. thank you. you don't know how badly i needed that to be honest",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "edi4u1a",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Honestly, if you did not, then you were watching the video incorrectly.",
+    "clean": "Honestly, if you did not, then you were watching the video incorrectly.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edj00rk",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "congrats to everyone who picked the over",
+    "clean": "congratulations to everyone who picked the over",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edjpabe",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Seeing how I was as a teen and how most teens are, nope! Dont want to deal with that.",
+    "clean": "Seeing how I was as a teen and how most teens are, no! Don't want to deal with that.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edjxpbo",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Ok im om the hunt thanks",
+    "clean": "Okay I'm on the hunt thanks",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edk0nru",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "nice!! I'll try this one",
+    "clean": "nice!! I'll try this one",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edm3gzx",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "You seriously reposted your repost of the same repost you reposted again.",
+    "clean": "You seriously reposted your repost of the same repost you reposted again.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edmkuuf",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "neat, thank you!",
+    "clean": "neat, thank you!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edn3z5j",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "No! You can't have that one! That's a coconut cake!",
+    "clean": "No! You can't have that one! That's a coconut cake!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ednbqbt",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Oh no! No, there was nothing wrong in your comment. I appreciate you taking the time!",
+    "clean": "Oh no! No, there was nothing wrong in your comment. I appreciate you taking the time!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edoi0c4",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thank you; I tried.",
+    "clean": "Thank you; I tried.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edouwrs",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "More Nice Guy IMO.",
+    "clean": "More Nice Guy in my opinion.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "edoxyzg",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Wow that's not OK",
+    "clean": "Wow that's not okay",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edp9hn5",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Yeah, sadly, looks like this champ will be pretty opressive.",
+    "clean": "Yeah, sadly, looks like this champ will be pretty oppressive.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "edsoyjt",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "That's literally impossible.",
+    "clean": "That's literally impossible.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edtkqat",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "Yes of mine worry, no one liked mine either.",
+    "clean": "Yes of mine worry, no one liked mine either.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edv3o9n",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Feels good man",
+    "clean": "Feels good man",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edw7wz9",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Irrelevant, actually You're both talking about different things",
+    "clean": "Irrelevant, actually You're both talking about different things",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edwf9b0",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Those words you used. I don't want to believe that exists.",
+    "clean": "Those words you used. I don't want to believe that exists.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edwv5o1",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Me me big sad.",
+    "clean": "Me me big sad.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edz7nsf",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "So they are up thanks",
+    "clean": "So they are up thanks",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edz9yfn",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Good luck on the change.",
+    "clean": "Good luck on the change.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edzorzo",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "You can't expect him to like food",
+    "clean": "You can't expect him to like food",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "edzup6c",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Clearly not well enough",
+    "clean": "Clearly not well enough",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "ee0psvl",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "So happy for you :)",
+    "clean": "So happy for you :)",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "ee0xvmh",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "This makes me so happy!",
+    "clean": "This makes me so happy!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee12et5",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Thats great... Here same with me",
+    "clean": "That's great... Here same with me",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee1ttjn",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Omg, thank you!",
+    "clean": "Oh my goodness, thank you!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee1z4ot",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Still is glitched to this day.... sad",
+    "clean": "Still is glitched to this day.... sad",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee24uie",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "The comments on this thread are what I expected and that makes me sad.",
+    "clean": "The comments on this thread are what I expected and that makes me sad.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee2deqk",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Oh that's good!",
+    "clean": "Oh that's good!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee2qylq",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Doesn't mean we can't improve on what we have",
+    "clean": "Doesn't mean we can't improve on what we have",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee3gcs6",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Orange you just soo cute.",
+    "clean": "Orange you just so cute.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee3o76x",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "says you, too bad you're totally wrong.",
+    "clean": "says you, too bad you're totally wrong.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee3wney",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Went in to the comments to look for this. Thanks!",
+    "clean": "Went in to the comments to look for this. Thanks!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee3xlfx",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "it's hurting my heart :( why did you leave me",
+    "clean": "it's hurting my heart :( why did you leave me",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee4ghbt",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "That's not cute",
+    "clean": "That's not cute",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "ee4vo6e",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "As it should be. Great.",
+    "clean": "As it should be. Great.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee6j2me",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "I think years...I'm not ready and I know it, but I know years",
+    "clean": "I think years...I'm not ready and I know it, but I know years",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee6peah",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "So much lonely",
+    "clean": "So much lonely",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee83yqt",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Right now, it feels like a good thing but not a great thing. I don't love it... But I don't hate it.",
+    "clean": "Right now, it feels like a good thing but not a great thing. I don't love it... But I don't hate it.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee8l5zw",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Right, ok thank you.",
+    "clean": "Right, okay thank you.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee8nf52",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "Get ready for another wasted season",
+    "clean": "Get ready for another wasted season",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ee9baxg",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "oh pls no",
+    "clean": "oh please no",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "eea7ivy",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "I am. I do! You're welcome.",
+    "clean": "I am. I do! You're welcome.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eeb5zu1",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Same...except that I'm not good looking :",
+    "clean": "Same...except that I'm not good looking :",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eebhsak",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "They are awesome!",
+    "clean": "They are awesome!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eee1mg7",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "That is amazing!",
+    "clean": "That is amazing!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "eeebmhi",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "I don't think this happened at all tbh",
+    "clean": "I don't think this happened at all to be honest",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "eegfjlp",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "I literally got the same bug",
+    "clean": "I literally got the same bug",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eegn38f",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "I'm sad for the bot. They only want a purpose",
+    "clean": "I'm sad for the bot. They only want a purpose",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eek85lm",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Outrage over something that isnt even true. Thats sad man Edit: well the bandwaggoning part is true",
+    "clean": "Outrage over something that isn't even true. That's sad man Edit: well the bandwagoning part is true",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eekh0zq",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "What a beauty",
+    "clean": "What a beauty",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eelpp19",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Still helpful. Thank you!",
+    "clean": "Still helpful. Thank you!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eems49s",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Feels good getting a number next to our name again.",
+    "clean": "Feels good getting a number next to our name again.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eenajtc",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "You must be wrong, because this is the sub for intelligent people!!!",
+    "clean": "You must be wrong, because this is the subreddit for intelligent people!!!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eenndaw",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Nah I dont think the panthers are good enough",
+    "clean": "No I don't think the panthers are good enough",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "eeo6dx4",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thanks. I guess.",
+    "clean": "Thanks. I guess.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eeoi9p4",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Great idea! Thanks :)",
+    "clean": "Great idea! Thanks :)",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eeoipmw",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "GO SUB TO HIM HES THE BEST",
+    "clean": "GO SUBSCRIBE TO HIM HE'S THE BEST",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eeotqy6",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "This is really cool and well made!",
+    "clean": "This is really cool and well made!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eep7jvc",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "Kids can't have fun anymore...:(",
+    "clean": "Kids can't have fun anymore...:(",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eepefiy",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "THIS MADE ME CRY",
+    "clean": "THIS MADE ME CRY",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eepq5y3",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thank you for sharing this with us",
+    "clean": "Thank you for sharing this with us",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eeq2rcw",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "No that would be yet another mistake.",
+    "clean": "No that would be yet another mistake.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eerlvqo",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "He looks like a model tbh. Very good looking man.",
+    "clean": "He looks like a model to be honest. Very good looking man.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "eesioex",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "I'm sorry it happened like that for you. I really can't imagine.",
+    "clean": "I'm sorry it happened like that for you. I really can't imagine.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eesptz5",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Lol it's a public sidewalk, I wouldn't call it their set",
+    "clean": "Laughing out loud it's a public sidewalk, I wouldn't call it their set",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "eesv6eg",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thank you, next!",
+    "clean": "Thank you, next!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eeswdga",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "You came here to cry",
+    "clean": "You came here to cry",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eesy0yz",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "This is just so sweet! That's all. :). So sweet.",
+    "clean": "This is just so sweet! That's all. :). So sweet.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eetfhzg",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "I missed that part unfortunately",
+    "clean": "I missed that part unfortunately",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "eeu0cdq",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Glad someone brought that up.",
+    "clean": "Glad someone brought that up.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eeuqefv",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "Maybe they'll change their mind one day! That sounds good, I'll give it a go some time!",
+    "clean": "Maybe they'll change their mind one day! That sounds good, I'll give it a go some time!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eev3a17",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "That is so cool!",
+    "clean": "That is so cool!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eev4wml",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "This is good. Thank you!",
+    "clean": "This is good. Thank you!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eevcnj0",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Quite enjoying this tbh",
+    "clean": "Quite enjoying this to be honest",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "eevt039",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "making photos look pretty",
+    "clean": "making photos look pretty",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eew47wk",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "I cant think of anything funny to say so upvote to give me free karma",
+    "clean": "I can't think of anything funny to say so upvote to give me free karma",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eews46j",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "No, it's not that one",
+    "clean": "No, it's not that one",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eexbn8q",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "What is normal? It should be tho....",
+    "clean": "What is normal? It should be though....",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "eexfjqb",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Lol. Thanks for the link.",
+    "clean": "Laughing out loud. Thanks for the link.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "eey3wm1",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "A waste of money to you is not a waste of money for everyone.",
+    "clean": "A waste of money to you is not a waste of money for everyone.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eezvo4a",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "This is amazing",
+    "clean": "This is amazing",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "eezyqc9",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Still can't see. Thanks.",
+    "clean": "Still can't see. Thanks.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ef09k1c",
+    "emotion": "sadness",
+    "label": "negative",
+    "raw": "Im so sad how that movie turned out. We could have achived something good",
+    "clean": "I'm so sad how that movie turned out. We could have achieved something good",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ef0hwog",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "I have always found them grating",
+    "clean": "I have always found them grating",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ef2p9mw",
+    "emotion": "joy",
+    "label": "positive",
+    "raw": "Congrats!!! Happy for you.",
+    "clean": "Congratulations!!! Happy for you.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ef3d3hj",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "The west is so unfair :(",
+    "clean": "The west is so unfair :(",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ef4jqg0",
+    "emotion": "annoyance",
+    "label": "negative",
+    "raw": "Download it again.",
+    "clean": "Download it again.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ef4ua8p",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "thats not good",
+    "clean": "that's not good",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "ef675xt",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "It's absolutely beautiful",
+    "clean": "It's absolutely beautiful",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": true
+  },
+  {
+    "id": "ef6p9kf",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "That is awesome.",
+    "clean": "That is awesome.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "efaqwhx",
+    "emotion": "admiration",
+    "label": "positive",
+    "raw": "That sounds really cool! I'll be there",
+    "clean": "That sounds really cool! I'll be there",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "efat5t8",
+    "emotion": "disapproval",
+    "label": "negative",
+    "raw": "Welp , that statement is not very wrong.",
+    "clean": "Well , that statement is not very wrong.",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "efbrh00",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "That number seems a bit low to me",
+    "clean": "That number seems a bit low to me",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "efcaa2y",
+    "emotion": "gratitude",
+    "label": "positive",
+    "raw": "Thank you! Good night!",
+    "clean": "Thank you! Good night!",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  },
+  {
+    "id": "efefkv4",
+    "emotion": "disappointment",
+    "label": "negative",
+    "raw": "Oof, what a bad and dated meme",
+    "clean": "Oof, what a bad and dated meme",
+    "source_split": "test",
+    "split": "reddit",
+    "original_pilot": false
+  }
+]

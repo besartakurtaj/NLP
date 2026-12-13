@@ -1,0 +1,1323 @@
+{
+  "seed": 47,
+  "counts": {
+    "train": 432,
+    "dev": 144,
+    "test": 288,
+    "challenge": 24,
+    "reddit": 130,
+    "forum_train": 160,
+    "forum_dev": 40
+  },
+  "sentiment_labels": [
+    "negative",
+    "positive"
+  ],
+  "margins": {
+    "frequency": 1.5,
+    "neural": 1.5
+  },
+  "development_sweep": [
+    {
+      "mode": "frequency",
+      "margin": 0.0,
+      "wer": 0.00975975975975976,
+      "exact_match": 0.9097222222222222,
+      "changed_exact_match": 0.8898305084745762,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "frequency",
+      "margin": 0.25,
+      "wer": 0.00975975975975976,
+      "exact_match": 0.9097222222222222,
+      "changed_exact_match": 0.8898305084745762,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "frequency",
+      "margin": 0.5,
+      "wer": 0.00975975975975976,
+      "exact_match": 0.9097222222222222,
+      "changed_exact_match": 0.8898305084745762,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "frequency",
+      "margin": 0.75,
+      "wer": 0.00975975975975976,
+      "exact_match": 0.9097222222222222,
+      "changed_exact_match": 0.8898305084745762,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "frequency",
+      "margin": 1.0,
+      "wer": 0.00975975975975976,
+      "exact_match": 0.9097222222222222,
+      "changed_exact_match": 0.8898305084745762,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "frequency",
+      "margin": 1.5,
+      "wer": 0.00975975975975976,
+      "exact_match": 0.9097222222222222,
+      "changed_exact_match": 0.8898305084745762,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "frequency",
+      "margin": 2.0,
+      "wer": 0.01126126126126126,
+      "exact_match": 0.8958333333333334,
+      "changed_exact_match": 0.8728813559322034,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "frequency",
+      "margin": 3.0,
+      "wer": 0.021021021021021023,
+      "exact_match": 0.8194444444444444,
+      "changed_exact_match": 0.7796610169491526,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "frequency",
+      "margin": 4.0,
+      "wer": 0.024024024024024024,
+      "exact_match": 0.7916666666666666,
+      "changed_exact_match": 0.7457627118644068,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "frequency",
+      "margin": 5.0,
+      "wer": 0.024774774774774775,
+      "exact_match": 0.7847222222222222,
+      "changed_exact_match": 0.7372881355932204,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "frequency",
+      "margin": 8.0,
+      "wer": 0.08108108108108109,
+      "exact_match": 0.3472222222222222,
+      "changed_exact_match": 0.2033898305084746,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "neural",
+      "margin": 0.0,
+      "wer": 0.00975975975975976,
+      "exact_match": 0.9097222222222222,
+      "changed_exact_match": 0.8898305084745762,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "neural",
+      "margin": 0.25,
+      "wer": 0.00975975975975976,
+      "exact_match": 0.9097222222222222,
+      "changed_exact_match": 0.8898305084745762,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "neural",
+      "margin": 0.5,
+      "wer": 0.00975975975975976,
+      "exact_match": 0.9097222222222222,
+      "changed_exact_match": 0.8898305084745762,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "neural",
+      "margin": 0.75,
+      "wer": 0.00975975975975976,
+      "exact_match": 0.9097222222222222,
+      "changed_exact_match": 0.8898305084745762,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "neural",
+      "margin": 1.0,
+      "wer": 0.00975975975975976,
+      "exact_match": 0.9097222222222222,
+      "changed_exact_match": 0.8898305084745762,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "neural",
+      "margin": 1.5,
+      "wer": 0.00975975975975976,
+      "exact_match": 0.9097222222222222,
+      "changed_exact_match": 0.8898305084745762,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "neural",
+      "margin": 2.0,
+      "wer": 0.01126126126126126,
+      "exact_match": 0.8958333333333334,
+      "changed_exact_match": 0.8728813559322034,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "neural",
+      "margin": 3.0,
+      "wer": 0.012012012012012012,
+      "exact_match": 0.8888888888888888,
+      "changed_exact_match": 0.864406779661017,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "neural",
+      "margin": 4.0,
+      "wer": 0.018018018018018018,
+      "exact_match": 0.8402777777777778,
+      "changed_exact_match": 0.8050847457627118,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "neural",
+      "margin": 5.0,
+      "wer": 0.025525525525525526,
+      "exact_match": 0.7777777777777778,
+      "changed_exact_match": 0.7288135593220338,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    },
+    {
+      "mode": "neural",
+      "margin": 8.0,
+      "wer": 0.06381381381381382,
+      "exact_match": 0.4930555555555556,
+      "changed_exact_match": 0.3813559322033898,
+      "clean_retention": 1.0,
+      "changed_count": 118,
+      "clean_count": 26
+    }
+  ],
+  "results": {
+    "test": {
+      "raw": {
+        "wer": 0.18340943683409436,
+        "exact_match": 0.1909722222222222,
+        "changed_exact_match": 0.0,
+        "clean_retention": 1.0,
+        "changed_count": 233,
+        "clean_count": 55,
+        "fixed_training": {
+          "accuracy": 0.6979166666666666,
+          "macro_f1": 0.6675820895522389,
+          "confusion_matrix": [
+            [
+              57,
+              87
+            ],
+            [
+              0,
+              144
+            ]
+          ],
+          "accuracy_delta_pp": 0.0,
+          "flips_to_correct": 0,
+          "flips_to_wrong": 0
+        },
+        "matched_training": {
+          "accuracy": 0.7152777777777778,
+          "macro_f1": 0.7125608568646543,
+          "confusion_matrix": [
+            [
+              117,
+              27
+            ],
+            [
+              55,
+              89
+            ]
+          ],
+          "accuracy_delta_pp": 0.0,
+          "flips_to_correct": 0,
+          "flips_to_wrong": 0
+        }
+      },
+      "rules": {
+        "wer": 0.0882800608828006,
+        "exact_match": 0.3090277777777778,
+        "changed_exact_match": 0.1459227467811159,
+        "clean_retention": 1.0,
+        "changed_count": 233,
+        "clean_count": 55,
+        "fixed_training": {
+          "accuracy": 0.6979166666666666,
+          "macro_f1": 0.6675820895522389,
+          "confusion_matrix": [
+            [
+              57,
+              87
+            ],
+            [
+              0,
+              144
+            ]
+          ],
+          "accuracy_delta_pp": 0.0,
+          "flips_to_correct": 0,
+          "flips_to_wrong": 0
+        },
+        "matched_training": {
+          "accuracy": 0.7013888888888888,
+          "macro_f1": 0.6996361872422993,
+          "confusion_matrix": [
+            [
+              112,
+              32
+            ],
+            [
+              54,
+              90
+            ]
+          ],
+          "accuracy_delta_pp": -1.388888888888895,
+          "flips_to_correct": 5,
+          "flips_to_wrong": 9
+        }
+      },
+      "frequency": {
+        "wer": 0.023211567732115676,
+        "exact_match": 0.8090277777777778,
+        "changed_exact_match": 0.8068669527896996,
+        "clean_retention": 0.8181818181818182,
+        "changed_count": 233,
+        "clean_count": 55,
+        "fixed_training": {
+          "accuracy": 0.9965277777777778,
+          "macro_f1": 0.996527735915026,
+          "confusion_matrix": [
+            [
+              143,
+              1
+            ],
+            [
+              0,
+              144
+            ]
+          ],
+          "accuracy_delta_pp": 29.861111111111114,
+          "flips_to_correct": 86,
+          "flips_to_wrong": 0
+        },
+        "matched_training": {
+          "accuracy": 0.9965277777777778,
+          "macro_f1": 0.996527735915026,
+          "confusion_matrix": [
+            [
+              143,
+              1
+            ],
+            [
+              0,
+              144
+            ]
+          ],
+          "accuracy_delta_pp": 28.125,
+          "flips_to_correct": 82,
+          "flips_to_wrong": 1
+        }
+      },
+      "neural": {
+        "wer": 0.02359208523592085,
+        "exact_match": 0.7986111111111112,
+        "changed_exact_match": 0.7939914163090128,
+        "clean_retention": 0.8181818181818182,
+        "changed_count": 233,
+        "clean_count": 55,
+        "fixed_training": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "confusion_matrix": [
+            [
+              144,
+              0
+            ],
+            [
+              0,
+              144
+            ]
+          ],
+          "accuracy_delta_pp": 30.208333333333336,
+          "flips_to_correct": 87,
+          "flips_to_wrong": 0
+        },
+        "matched_training": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "confusion_matrix": [
+            [
+              144,
+              0
+            ],
+            [
+              0,
+              144
+            ]
+          ],
+          "accuracy_delta_pp": 28.47222222222222,
+          "flips_to_correct": 82,
+          "flips_to_wrong": 0
+        }
+      },
+      "reference": {
+        "wer": 0.0,
+        "exact_match": 1.0,
+        "changed_exact_match": 1.0,
+        "clean_retention": 1.0,
+        "changed_count": 233,
+        "clean_count": 55,
+        "fixed_training": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "confusion_matrix": [
+            [
+              144,
+              0
+            ],
+            [
+              0,
+              144
+            ]
+          ],
+          "accuracy_delta_pp": 30.208333333333336,
+          "flips_to_correct": 87,
+          "flips_to_wrong": 0
+        },
+        "matched_training": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "confusion_matrix": [
+            [
+              144,
+              0
+            ],
+            [
+              0,
+              144
+            ]
+          ],
+          "accuracy_delta_pp": 28.47222222222222,
+          "flips_to_correct": 82,
+          "flips_to_wrong": 0
+        }
+      }
+    },
+    "challenge": {
+      "raw": {
+        "wer": 0.17903930131004367,
+        "exact_match": 0.16666666666666666,
+        "changed_exact_match": 0.0,
+        "clean_retention": 1.0,
+        "changed_count": 20,
+        "clean_count": 4,
+        "fixed_training": {
+          "accuracy": 0.5833333333333334,
+          "macro_f1": 0.4957983193277311,
+          "confusion_matrix": [
+            [
+              2,
+              10
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "accuracy_delta_pp": 0.0,
+          "flips_to_correct": 0,
+          "flips_to_wrong": 0
+        },
+        "matched_training": {
+          "accuracy": 0.6666666666666666,
+          "macro_f1": 0.6643356643356644,
+          "confusion_matrix": [
+            [
+              9,
+              3
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "accuracy_delta_pp": 0.0,
+          "flips_to_correct": 0,
+          "flips_to_wrong": 0
+        }
+      },
+      "rules": {
+        "wer": 0.0611353711790393,
+        "exact_match": 0.4166666666666667,
+        "changed_exact_match": 0.3,
+        "clean_retention": 1.0,
+        "changed_count": 20,
+        "clean_count": 4,
+        "fixed_training": {
+          "accuracy": 0.6666666666666666,
+          "macro_f1": 0.625,
+          "confusion_matrix": [
+            [
+              4,
+              8
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "accuracy_delta_pp": 8.333333333333325,
+          "flips_to_correct": 2,
+          "flips_to_wrong": 0
+        },
+        "matched_training": {
+          "accuracy": 0.7083333333333334,
+          "macro_f1": 0.7037037037037037,
+          "confusion_matrix": [
+            [
+              10,
+              2
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "accuracy_delta_pp": 4.166666666666674,
+          "flips_to_correct": 2,
+          "flips_to_wrong": 1
+        }
+      },
+      "frequency": {
+        "wer": 0.048034934497816595,
+        "exact_match": 0.625,
+        "changed_exact_match": 0.65,
+        "clean_retention": 0.5,
+        "changed_count": 20,
+        "clean_count": 4,
+        "fixed_training": {
+          "accuracy": 0.7916666666666666,
+          "macro_f1": 0.7822141560798548,
+          "confusion_matrix": [
+            [
+              7,
+              5
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "accuracy_delta_pp": 20.833333333333325,
+          "flips_to_correct": 5,
+          "flips_to_wrong": 0
+        },
+        "matched_training": {
+          "accuracy": 0.7916666666666666,
+          "macro_f1": 0.7822141560798548,
+          "confusion_matrix": [
+            [
+              7,
+              5
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "accuracy_delta_pp": 12.5,
+          "flips_to_correct": 6,
+          "flips_to_wrong": 3
+        }
+      },
+      "neural": {
+        "wer": 0.043668122270742356,
+        "exact_match": 0.625,
+        "changed_exact_match": 0.65,
+        "clean_retention": 0.5,
+        "changed_count": 20,
+        "clean_count": 4,
+        "fixed_training": {
+          "accuracy": 0.7916666666666666,
+          "macro_f1": 0.7822141560798548,
+          "confusion_matrix": [
+            [
+              7,
+              5
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "accuracy_delta_pp": 20.833333333333325,
+          "flips_to_correct": 5,
+          "flips_to_wrong": 0
+        },
+        "matched_training": {
+          "accuracy": 0.7916666666666666,
+          "macro_f1": 0.7822141560798548,
+          "confusion_matrix": [
+            [
+              7,
+              5
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "accuracy_delta_pp": 12.5,
+          "flips_to_correct": 6,
+          "flips_to_wrong": 3
+        }
+      },
+      "reference": {
+        "wer": 0.0,
+        "exact_match": 1.0,
+        "changed_exact_match": 1.0,
+        "clean_retention": 1.0,
+        "changed_count": 20,
+        "clean_count": 4,
+        "fixed_training": {
+          "accuracy": 0.7916666666666666,
+          "macro_f1": 0.7822141560798548,
+          "confusion_matrix": [
+            [
+              7,
+              5
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "accuracy_delta_pp": 20.833333333333325,
+          "flips_to_correct": 5,
+          "flips_to_wrong": 0
+        },
+        "matched_training": {
+          "accuracy": 0.7916666666666666,
+          "macro_f1": 0.7822141560798548,
+          "confusion_matrix": [
+            [
+              7,
+              5
+            ],
+            [
+              0,
+              12
+            ]
+          ],
+          "accuracy_delta_pp": 12.5,
+          "flips_to_correct": 6,
+          "flips_to_wrong": 3
+        }
+      }
+    },
+    "reddit": {
+      "raw": {
+        "wer": 0.07010309278350516,
+        "exact_match": 0.7230769230769231,
+        "changed_exact_match": 0.0,
+        "clean_retention": 1.0,
+        "changed_count": 36,
+        "clean_count": 94,
+        "fixed_training": {
+          "accuracy": 0.5076923076923077,
+          "macro_f1": 0.3502030615432677,
+          "confusion_matrix": [
+            [
+              1,
+              64
+            ],
+            [
+              0,
+              65
+            ]
+          ],
+          "accuracy_delta_pp": 0.0,
+          "flips_to_correct": 0,
+          "flips_to_wrong": 0
+        },
+        "matched_training": {
+          "accuracy": 0.5076923076923077,
+          "macro_f1": 0.4837428642343013,
+          "confusion_matrix": [
+            [
+              47,
+              18
+            ],
+            [
+              46,
+              19
+            ]
+          ],
+          "accuracy_delta_pp": 0.0,
+          "flips_to_correct": 0,
+          "flips_to_wrong": 0
+        }
+      },
+      "rules": {
+        "wer": 0.05154639175257732,
+        "exact_match": 0.7615384615384615,
+        "changed_exact_match": 0.1388888888888889,
+        "clean_retention": 1.0,
+        "changed_count": 36,
+        "clean_count": 94,
+        "fixed_training": {
+          "accuracy": 0.5076923076923077,
+          "macro_f1": 0.3502030615432677,
+          "confusion_matrix": [
+            [
+              1,
+              64
+            ],
+            [
+              0,
+              65
+            ]
+          ],
+          "accuracy_delta_pp": 0.0,
+          "flips_to_correct": 0,
+          "flips_to_wrong": 0
+        },
+        "matched_training": {
+          "accuracy": 0.4846153846153846,
+          "macro_f1": 0.4613814853750541,
+          "confusion_matrix": [
+            [
+              45,
+              20
+            ],
+            [
+              47,
+              18
+            ]
+          ],
+          "accuracy_delta_pp": -2.307692307692305,
+          "flips_to_correct": 0,
+          "flips_to_wrong": 3
+        }
+      },
+      "frequency": {
+        "wer": 0.12886597938144329,
+        "exact_match": 0.4153846153846154,
+        "changed_exact_match": 0.1111111111111111,
+        "clean_retention": 0.5319148936170213,
+        "changed_count": 36,
+        "clean_count": 94,
+        "fixed_training": {
+          "accuracy": 0.5076923076923077,
+          "macro_f1": 0.3627450980392157,
+          "confusion_matrix": [
+            [
+              2,
+              63
+            ],
+            [
+              1,
+              64
+            ]
+          ],
+          "accuracy_delta_pp": 0.0,
+          "flips_to_correct": 1,
+          "flips_to_wrong": 1
+        },
+        "matched_training": {
+          "accuracy": 0.5076923076923077,
+          "macro_f1": 0.3627450980392157,
+          "confusion_matrix": [
+            [
+              2,
+              63
+            ],
+            [
+              1,
+              64
+            ]
+          ],
+          "accuracy_delta_pp": 0.0,
+          "flips_to_correct": 46,
+          "flips_to_wrong": 46
+        }
+      },
+      "neural": {
+        "wer": 0.10309278350515463,
+        "exact_match": 0.5230769230769231,
+        "changed_exact_match": 0.1111111111111111,
+        "clean_retention": 0.6808510638297872,
+        "changed_count": 36,
+        "clean_count": 94,
+        "fixed_training": {
+          "accuracy": 0.5076923076923077,
+          "macro_f1": 0.3627450980392157,
+          "confusion_matrix": [
+            [
+              2,
+              63
+            ],
+            [
+              1,
+              64
+            ]
+          ],
+          "accuracy_delta_pp": 0.0,
+          "flips_to_correct": 1,
+          "flips_to_wrong": 1
+        },
+        "matched_training": {
+          "accuracy": 0.5076923076923077,
+          "macro_f1": 0.3627450980392157,
+          "confusion_matrix": [
+            [
+              2,
+              63
+            ],
+            [
+              1,
+              64
+            ]
+          ],
+          "accuracy_delta_pp": 0.0,
+          "flips_to_correct": 46,
+          "flips_to_wrong": 46
+        }
+      },
+      "reference": {
+        "wer": 0.0,
+        "exact_match": 1.0,
+        "changed_exact_match": 1.0,
+        "clean_retention": 1.0,
+        "changed_count": 36,
+        "clean_count": 94,
+        "fixed_training": {
+          "accuracy": 0.5076923076923077,
+          "macro_f1": 0.3502030615432677,
+          "confusion_matrix": [
+            [
+              1,
+              64
+            ],
+            [
+              0,
+              65
+            ]
+          ],
+          "accuracy_delta_pp": 0.0,
+          "flips_to_correct": 0,
+          "flips_to_wrong": 0
+        },
+        "matched_training": {
+          "accuracy": 0.5076923076923077,
+          "macro_f1": 0.3502030615432677,
+          "confusion_matrix": [
+            [
+              1,
+              64
+            ],
+            [
+              0,
+              65
+            ]
+          ],
+          "accuracy_delta_pp": 0.0,
+          "flips_to_correct": 46,
+          "flips_to_wrong": 46
+        }
+      }
+    }
+  },
+  "forum_adaptation": {
+    "margins": {
+      "frequency": 8.0,
+      "neural": 8.0
+    },
+    "development_sweep": [
+      {
+        "mode": "frequency",
+        "margin": 0.0,
+        "wer": 0.0778688524590164,
+        "exact_match": 0.65,
+        "changed_exact_match": 0.38461538461538464,
+        "clean_retention": 0.7777777777777778,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "frequency",
+        "margin": 0.25,
+        "wer": 0.0778688524590164,
+        "exact_match": 0.65,
+        "changed_exact_match": 0.38461538461538464,
+        "clean_retention": 0.7777777777777778,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "frequency",
+        "margin": 0.5,
+        "wer": 0.07377049180327869,
+        "exact_match": 0.675,
+        "changed_exact_match": 0.38461538461538464,
+        "clean_retention": 0.8148148148148148,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "frequency",
+        "margin": 0.75,
+        "wer": 0.06967213114754098,
+        "exact_match": 0.7,
+        "changed_exact_match": 0.38461538461538464,
+        "clean_retention": 0.8518518518518519,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "frequency",
+        "margin": 1.0,
+        "wer": 0.06557377049180328,
+        "exact_match": 0.7,
+        "changed_exact_match": 0.38461538461538464,
+        "clean_retention": 0.8518518518518519,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "frequency",
+        "margin": 1.5,
+        "wer": 0.06557377049180328,
+        "exact_match": 0.7,
+        "changed_exact_match": 0.38461538461538464,
+        "clean_retention": 0.8518518518518519,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "frequency",
+        "margin": 2.0,
+        "wer": 0.06557377049180328,
+        "exact_match": 0.7,
+        "changed_exact_match": 0.38461538461538464,
+        "clean_retention": 0.8518518518518519,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "frequency",
+        "margin": 3.0,
+        "wer": 0.05737704918032787,
+        "exact_match": 0.75,
+        "changed_exact_match": 0.46153846153846156,
+        "clean_retention": 0.8888888888888888,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "frequency",
+        "margin": 4.0,
+        "wer": 0.04918032786885246,
+        "exact_match": 0.8,
+        "changed_exact_match": 0.46153846153846156,
+        "clean_retention": 0.9629629629629629,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "frequency",
+        "margin": 5.0,
+        "wer": 0.04918032786885246,
+        "exact_match": 0.8,
+        "changed_exact_match": 0.46153846153846156,
+        "clean_retention": 0.9629629629629629,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "frequency",
+        "margin": 8.0,
+        "wer": 0.045081967213114756,
+        "exact_match": 0.825,
+        "changed_exact_match": 0.46153846153846156,
+        "clean_retention": 1.0,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "neural",
+        "margin": 0.0,
+        "wer": 0.08196721311475409,
+        "exact_match": 0.65,
+        "changed_exact_match": 0.38461538461538464,
+        "clean_retention": 0.7777777777777778,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "neural",
+        "margin": 0.25,
+        "wer": 0.08196721311475409,
+        "exact_match": 0.65,
+        "changed_exact_match": 0.38461538461538464,
+        "clean_retention": 0.7777777777777778,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "neural",
+        "margin": 0.5,
+        "wer": 0.08196721311475409,
+        "exact_match": 0.65,
+        "changed_exact_match": 0.38461538461538464,
+        "clean_retention": 0.7777777777777778,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "neural",
+        "margin": 0.75,
+        "wer": 0.0778688524590164,
+        "exact_match": 0.65,
+        "changed_exact_match": 0.38461538461538464,
+        "clean_retention": 0.7777777777777778,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "neural",
+        "margin": 1.0,
+        "wer": 0.0778688524590164,
+        "exact_match": 0.65,
+        "changed_exact_match": 0.38461538461538464,
+        "clean_retention": 0.7777777777777778,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "neural",
+        "margin": 1.5,
+        "wer": 0.06967213114754098,
+        "exact_match": 0.675,
+        "changed_exact_match": 0.38461538461538464,
+        "clean_retention": 0.8148148148148148,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "neural",
+        "margin": 2.0,
+        "wer": 0.06147540983606557,
+        "exact_match": 0.725,
+        "changed_exact_match": 0.46153846153846156,
+        "clean_retention": 0.8518518518518519,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "neural",
+        "margin": 3.0,
+        "wer": 0.05737704918032787,
+        "exact_match": 0.75,
+        "changed_exact_match": 0.46153846153846156,
+        "clean_retention": 0.8888888888888888,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "neural",
+        "margin": 4.0,
+        "wer": 0.05327868852459016,
+        "exact_match": 0.775,
+        "changed_exact_match": 0.46153846153846156,
+        "clean_retention": 0.9259259259259259,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "neural",
+        "margin": 5.0,
+        "wer": 0.05327868852459016,
+        "exact_match": 0.775,
+        "changed_exact_match": 0.46153846153846156,
+        "clean_retention": 0.9259259259259259,
+        "changed_count": 13,
+        "clean_count": 27
+      },
+      {
+        "mode": "neural",
+        "margin": 8.0,
+        "wer": 0.045081967213114756,
+        "exact_match": 0.825,
+        "changed_exact_match": 0.46153846153846156,
+        "clean_retention": 1.0,
+        "changed_count": 13,
+        "clean_count": 27
+      }
+    ],
+    "learned_rules": {
+      "omg": "oh my goodness",
+      "im": "i'm",
+      "lol": "laughing out loud",
+      "cant": "can't",
+      "nah": "no",
+      "nope": "no",
+      "dont": "don't",
+      "thats": "that's",
+      "yep": "yes",
+      "tho": "though"
+    },
+    "neural_changes_beyond_rules": 0,
+    "methods": {
+      "Raw": {
+        "wer": 0.07010309278350516,
+        "exact_match": 0.7230769230769231,
+        "changed_exact_match": 0.0,
+        "clean_retention": 1.0,
+        "changed_count": 36,
+        "clean_count": 94,
+        "accuracy": 0.8,
+        "macro_f1": 0.799573055028463,
+        "confusion_matrix": [
+          [
+            49,
+            16
+          ],
+          [
+            10,
+            55
+          ]
+        ],
+        "delta_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ],
+        "corrected": 0,
+        "harmed": 0
+      },
+      "Original neural": {
+        "wer": 0.10309278350515463,
+        "exact_match": 0.5230769230769231,
+        "changed_exact_match": 0.1111111111111111,
+        "clean_retention": 0.6808510638297872,
+        "changed_count": 36,
+        "clean_count": 94,
+        "accuracy": 0.7692307692307693,
+        "macro_f1": 0.7690120824449183,
+        "confusion_matrix": [
+          [
+            48,
+            17
+          ],
+          [
+            13,
+            52
+          ]
+        ],
+        "delta_pp": -3.076923076923077,
+        "interval_pp": [
+          -9.230769230769232,
+          3.076923076923077
+        ],
+        "corrected": 6,
+        "harmed": 10
+      },
+      "Adapted rules": {
+        "wer": 0.023711340206185566,
+        "exact_match": 0.8615384615384616,
+        "changed_exact_match": 0.5,
+        "clean_retention": 1.0,
+        "changed_count": 36,
+        "clean_count": 94,
+        "accuracy": 0.7769230769230769,
+        "macro_f1": 0.7765925925925926,
+        "confusion_matrix": [
+          [
+            48,
+            17
+          ],
+          [
+            12,
+            53
+          ]
+        ],
+        "delta_pp": -2.307692307692308,
+        "interval_pp": [
+          -6.153846153846154,
+          0.7692307692307693
+        ],
+        "corrected": 1,
+        "harmed": 4
+      },
+      "Adapted frequency": {
+        "wer": 0.023711340206185566,
+        "exact_match": 0.8615384615384616,
+        "changed_exact_match": 0.5,
+        "clean_retention": 1.0,
+        "changed_count": 36,
+        "clean_count": 94,
+        "accuracy": 0.7769230769230769,
+        "macro_f1": 0.7765925925925926,
+        "confusion_matrix": [
+          [
+            48,
+            17
+          ],
+          [
+            12,
+            53
+          ]
+        ],
+        "delta_pp": -2.307692307692308,
+        "interval_pp": [
+          -6.153846153846154,
+          0.7692307692307693
+        ],
+        "corrected": 1,
+        "harmed": 4
+      },
+      "Adapted neural": {
+        "wer": 0.023711340206185566,
+        "exact_match": 0.8615384615384616,
+        "changed_exact_match": 0.5,
+        "clean_retention": 1.0,
+        "changed_count": 36,
+        "clean_count": 94,
+        "accuracy": 0.7769230769230769,
+        "macro_f1": 0.7765925925925926,
+        "confusion_matrix": [
+          [
+            48,
+            17
+          ],
+          [
+            12,
+            53
+          ]
+        ],
+        "delta_pp": -2.307692307692308,
+        "interval_pp": [
+          -6.153846153846154,
+          0.7692307692307693
+        ],
+        "corrected": 1,
+        "harmed": 4
+      },
+      "Reference": {
+        "wer": 0.0,
+        "exact_match": 1.0,
+        "changed_exact_match": 1.0,
+        "clean_retention": 1.0,
+        "changed_count": 36,
+        "clean_count": 94,
+        "accuracy": 0.7923076923076923,
+        "macro_f1": 0.792,
+        "confusion_matrix": [
+          [
+            49,
+            16
+          ],
+          [
+            11,
+            54
+          ]
+        ],
+        "delta_pp": -0.7692307692307693,
+        "interval_pp": [
+          -4.615384615384616,
+          3.076923076923077
+        ],
+        "corrected": 3,
+        "harmed": 4
+      }
+    },
+    "slices": {
+      "Lexically noisy": {
+        "n": 36,
+        "raw_accuracy": 0.8055555555555556,
+        "neural_accuracy": 0.7222222222222222,
+        "delta_pp": -8.333333333333332,
+        "interval_pp": [
+          -19.444444444444446,
+          2.7777777777777777
+        ],
+        "corrected": 1,
+        "harmed": 4
+      },
+      "Already clean": {
+        "n": 94,
+        "raw_accuracy": 0.7978723404255319,
+        "neural_accuracy": 0.7978723404255319,
+        "delta_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ],
+        "corrected": 0,
+        "harmed": 0
+      },
+      "New since pilot": {
+        "n": 110,
+        "raw_accuracy": 0.7818181818181819,
+        "neural_accuracy": 0.7727272727272727,
+        "delta_pp": -0.9090909090909091,
+        "interval_pp": [
+          -2.727272727272727,
+          0.0
+        ],
+        "corrected": 0,
+        "harmed": 1
+      }
+    }
+  }
+}
